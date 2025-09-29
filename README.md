@@ -26,15 +26,3 @@ This app calculates Body Mass Index (BMI) based on user inputs for weight and he
 
 ---
 
-## Screenshots
-
-*(Add screenshots of your app here for better clarity)*
-
----
-
-## Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/hamza5849/bmi-calculator-app.git
-cd bmi-calculator-app
